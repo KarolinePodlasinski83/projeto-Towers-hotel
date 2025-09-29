@@ -1,0 +1,104 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+/* CABEÇALHO */
+.navbar {
+    background-color: #291d53;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #fff;
+    color: #c16814;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover {
+    color: #fff;
+}
+
+.navbar-toggle {
+    background-color: #6dcbde;
+}
+
+/* Títulos */
+.section-title {
+    font-family: Pacifico, cursive;
+}
+
+/* Fundo das secções */
+#sobre-o-hotel, #cardapio {
+    background-color:  #5ecee4;
+}
+
+/* Cor personalizada */
+.text-colored {
+    color: #2c7483;
+}
+
+#eventos {
+    background-color: #7fbcc8;
+}
+
+/* CARDÁPIO */
+#cardapio {
+    background-color: #5ecee4;
+}
+
+.nav-cardapio .nav-link {
+    color: #2c7483;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+    background-color: #291d53;
+    color: #6dcbde;
+}
+
+
+
+/* Evitar redimensionar textarea */
+.no-resize {
+    resize: none;
+}
+
+/* Ícones sociais */
+.social-links li a {
+    text-decoration: none;
+}
+
+/* --- Nosso Restaurante --- */
+#restaurante {
+    background-color: #f8f9fa; /* cor clara para destacar */
+}
+
+#restaurante img {
+    max-height: 350px;
+    object-fit: cover;
+}
+
+#restaurante h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+#restaurante p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#restaurante ul li {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+/* Para telas pequenas (mobile), aumenta um pouco a altura */
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 35vh;
+    }
+}
